@@ -1,0 +1,113 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2f7;
+  color: #222;
+}
+
+/* Main application area */
+.app {
+  min-height: 100vh;
+}
+
+/* Top navigation */
+nav {
+  background: #0ea5e9;
+  padding: 18px 40px;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  opacity: 0.85;
+}
+
+/* Shared form container for Department, Employee, Salary */
+.form-container {
+  width: 100%;
+  max-width: 450px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Form title */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+/* Labels */
+.form-container label {
+  display: block;
+  margin: 12px 0 6px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Inputs */
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+  border-color: #0ea5e9;
+}
+
+/* Buttons */
+.form-container button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 11px;
+  background: #0ea5e9;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #0284c7;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  nav {
+    padding: 15px 20px;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  .form-container {
+    margin: 30px 15px;
+    padding: 25px;
+  }
+}
